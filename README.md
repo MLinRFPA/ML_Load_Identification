@@ -39,7 +39,7 @@ Edit the top of `run_inference.py` to set:
 By default, the script resolves paths relative to `run_inference.py` itself:
 
 - `testdata/test_data_set_1.mat`
-- `checkpoints/model_trial_000_53.8dB.pth`
+- `checkpoints/inferencemodel.pth`
 - `outputs/`
 
 That means another user can clone the repository anywhere on their machine and run it
