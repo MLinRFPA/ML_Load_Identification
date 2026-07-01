@@ -50,7 +50,7 @@ print(f"N_Parameter      : {num_parameters}")
 # 2. Load pre-trained model
 # ============================================================
 checkpoint_dir = os.path.join(package_dir, "checkpoints")
-model_filename = "model_trial_000_53.8dB.pth"
+model_filename = "inference_model.pth"
 model_path = os.path.join(checkpoint_dir, model_filename)
 
 print(f"\nLoading model from:\n  {model_path}")
